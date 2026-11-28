@@ -116,7 +116,8 @@ Fix every row in the Fix table, most severe first, following the user's global r
 
 Never act on a Decide row until the user picks it. Don't commit or push.
 
-Finish with:
-- one line per fixed row: `#n → what changed (file:line)`, plus how it was proven;
-- the changed files, so the user can review them in the IDE;
-- one closing line naming the Decide rows that need a call, e.g. "Your call on 3–5."
+Finish with two sections, each a table, keeping every row's number:
+- **Fixed**: `| # | Severity | Type | Issue | What changed | Proof |`, one row per fixed row, with the `file:line` link in What changed so the table also lists the changed files.
+- **Decide**: the Decide table again, same columns as step 5, then one closing line naming the rows that need a call, e.g. "Your call on 3–5." Leave the section out if there are no Decide rows.
+
+Put a line holding only `&nbsp;` between the two sections, so the renderer shows a blank line before **Decide**.
