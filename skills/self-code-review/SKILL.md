@@ -118,6 +118,18 @@ Never act on a Decide row until the user picks it. Don't commit or push.
 
 Finish with two sections, each a table, keeping every row's number:
 - **Fixed**: `| # | Severity | Type | Issue | What changed | Proof |`, one row per fixed row, with the `file:line` link in What changed so the table also lists the changed files.
-- **Decide**: the Decide table again, same columns as step 5, then one closing line naming the rows that need a call, e.g. "Your call on 3–5." Leave the section out if there are no Decide rows.
+- **Decide**: the Decide table again, with an **Options** column in place of Recommend: lettered choices on one line, separated by ` · `, with "(my pick)" on the one you'd choose. A `Lean` row lists the choices. A `Check` row says what to check and where, then one option per outcome. A `Skip` row offers `a` skip, `b` fix anyway. Close with one line on how to answer, e.g. "Reply `3a`, `4b`, or ask me to explain one." Leave the section out if there are no Decide rows.
 
 Put a line holding only `&nbsp;` between the two sections, so the renderer shows a blank line before **Decide**.
+
+```markdown
+**Decide**
+
+| # | Severity | Type | Issue | Options |
+|---|---|---|---|---|
+| 3 | High | Business Behaviour | Job Numbers like "N/A" end in "A", so they count as Apex Insurance | a. Ignore "N/A" (my pick) · b. Leave it |
+| 4 | Medium | Business Behaviour | Archived jobs still show on the board until refresh | Archive one on staging: a. still shows → fix · b. gone → leave |
+| 5 | Low | Security | Admins can edit totals through the API, skipping the audit log | a. Skip, admins are trusted (my pick) · b. Fix anyway |
+
+Reply `3a`, `4b`, or ask me to explain one.
+```
