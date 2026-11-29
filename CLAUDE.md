@@ -83,6 +83,9 @@
 - Leave comments that already exist in the code as they are, unless the user asks to change them.
 - Only exception: the header comment that verification scripts must start with (see "Verification scripts").
 
+## Code style: no nested ternaries
+- Never put a ternary inside another ternary. Use an early return, an `if`/`else`, a named `const` for the inner branch, or a lookup object instead.
+
 ## Commit messages and branch names
 - Commit subject: `<type>: <summary>`, like Commitizen but with no scope in parentheses (`feat: …`, never `feat(pdf): …`).
 - Types: `feat` (new or changed behaviour), `fix` (bug fix), `refactor` (code change with no behaviour change), `chore` (tooling, scripts, config, seed data, dependencies).
