@@ -122,6 +122,8 @@ Finish with two sections, each a table, keeping every row's number:
 
 Put a line holding only `&nbsp;` between the two sections, so the renderer shows a blank line before **Decide**.
 
+While any Decide row is still open, the **Decide** table (with its Options column) goes in the last message of every turn, even when more work followed the review in that turn (another skill such as `/simplify`, more fixes, a handover). Never name open rows only in prose, such as "`1a`/`1b` (column width)"; show the table again, keeping each row's number.
+
 ```markdown
 **Decide**
 
